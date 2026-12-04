@@ -7,7 +7,6 @@
 <meta name="description" content="Đồng hành 1–1 xây kênh YouTube Shorts, video dài và trang Facebook Reels view ngoại. 27 ngách đã nghiên cứu. Không lộ mặt, không cần tiếng Anh. Làm đúng chính sách nội dung AI.">
 <meta property="og:title" content="KENMMO · Đồng hành 1–1 xây kênh view ngoại">
 <meta property="og:description" content="27 ngách đã nghiên cứu. Chuyên viên ngồi làm cùng bạn trên kênh của bạn, video đầu tiên đăng ngay trong buổi làm việc.">
-<meta property="og:image" content="https://kenmmo8.github.io/ngach-short/truyen-sua-nha/img/riseandbuild-popular.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
@@ -70,15 +69,6 @@ section>.wrap{padding-block:80px}
 .stat+.stat{padding-left:16px;border-left:1px solid #3a352d}
 .stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--dark-ink)}
 .stat span{display:block;font-size:14px;color:var(--dark-muted);margin-top:6px}
-.mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;transform:rotate(-2deg)}
-.mosaic a{display:block;border-radius:10px;overflow:hidden;position:relative;aspect-ratio:4/5;background:#2a251f}
-.mosaic a:nth-child(2){margin-top:36px}
-.mosaic a:nth-child(3){margin-top:-36px}
-.mosaic img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
-.mosaic a:hover img{transform:scale(1.05)}
-.mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;font-size:13px;font-weight:600;line-height:1.3}
-.mosaic figcaption b{display:block;font-family:var(--display);font-weight:400;font-size:26px;color:#fff}
-@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.mosaic{transform:none;max-width:520px}}
 
 /* pains */
 .pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -218,6 +208,42 @@ footer{background:var(--dark);color:var(--dark-muted);font-size:14px}
 footer .wrap{padding-block:36px 100px;display:grid;gap:12px}
 footer b{color:var(--dark-ink)}
 
+
+/* proof tiles */
+.proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pt{background:#221e18;border:1px solid #3a352d;border-radius:14px;padding:22px;display:grid;gap:4px;align-content:start}
+.pt b{font-family:var(--display);font-weight:400;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--dark-ink)}
+.pt.big{background:var(--accent);border-color:var(--accent)}
+.pt.big span,.pt.big em{color:#fff}
+.pt span{color:var(--dark-muted);font-size:15px}
+.pt em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-top:8px}
+.pt.wide{grid-column:1/-1}
+.pnote{grid-column:1/-1;font-size:13px;color:var(--dark-muted)}
+/* quiz */
+.quiz{background:var(--dark);color:var(--dark-ink);border-radius:18px;padding:32px;margin-bottom:28px;min-height:190px}
+.quiz small{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.quiz b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,36px);text-transform:uppercase;margin:6px 0 18px;line-height:1.1}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts button{font:600 16px var(--body);padding:13px 20px;border-radius:10px;border:1.5px solid #4a443a;background:#221e18;color:var(--dark-ink);cursor:pointer;text-align:left}
+.opts button:hover{border-color:var(--accent);background:#2c241c}
+.qres p{color:var(--dark-muted);max-width:70ch}
+.qres .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.qres .btn-ghost{color:var(--dark-ink)}
+.qres .hint{font-size:14px;margin-top:12px}
+.qres .hint span{color:var(--dark-ink)}
+/* groups */
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
+.grp{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px;position:relative;transition:border-color .2s,box-shadow .2s}
+.grp.on{border:2px solid var(--accent);box-shadow:0 14px 34px rgba(217,48,28,.18)}
+.grp .tag{position:static;align-self:flex-start}
+.grp .num{font-family:var(--display);font-size:40px;line-height:1;color:var(--accent)}
+.grp .num small{display:block;font-family:var(--body);font-size:13px;color:var(--muted);font-weight:500;margin-top:6px}
+.grp p{color:var(--muted);font-size:15px}
+.gm{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.gm span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
+.grp .more{font-weight:700;font-size:15px;text-decoration:none}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+
 /* mobile sticky */
 .mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:10px;padding:10px max(12px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--line)}
 .mbar a{flex:1;justify-content:center;padding:12px}
@@ -230,7 +256,7 @@ footer b{color:var(--dark-ink)}
   <div class="wrap">
     <a class="logo" href="#">KEN<span>MMO</span></a>
     <nav class="nav" aria-label="Mục lục">
-      <a href="#ngach">Thư viện ngách</a>
+      <a href="#ngach">Chọn ngách</a>
       <a href="#goi">Gói dịch vụ</a>
       <a href="#quy-trinh">Quy trình</a>
       <a href="#cam-ket">Cam kết</a>
@@ -249,7 +275,7 @@ footer b{color:var(--dark-ink)}
       <h1>Xây kênh YouTube, Facebook <em>view ngoại</em> cùng chuyên viên</h1>
       <p class="sub"><b>Không lộ mặt. Không cần nói tiếng Anh. Từ 690K / quy trình.</b> Bạn chọn ngách, chuyên viên ngồi làm cùng bạn ngay trên kênh của bạn cho đến khi video đầu tiên được đăng và bạn tự chạy được quy trình.</p>
       <div class="cta">
-        <a class="btn btn-main" href="#ngach">Xem 27 ngách</a>
+        <a class="btn btn-main" href="#ngach">Chọn ngách trong 30 giây</a>
         <a class="btn btn-ghost" href="https://zalo.me/0823968319" target="_blank" rel="noopener">Nhắn Zalo tư vấn</a>
       </div>
       <div class="stats">
@@ -258,11 +284,12 @@ footer b{color:var(--dark-ink)}
         <div class="stat"><b>2 ngày</b><span>triển khai gói video dài</span></div>
       </div>
     </div>
-    <div class="mosaic" aria-label="Một số ngách nổi bật">
-      <a href="may-gat-do-choi/"><figure style="margin:0;height:100%"><img src="may-gat-do-choi/img/mowtor-popular.jpg" alt="Kênh mẫu Shorts máy gặt đồ chơi"><figcaption><b>101 triệu</b>lượt xem 1 Short · Máy gặt đồ chơi</figcaption></figure></a>
-      <a href="me-che-mua-cho-con/"><figure style="margin:0;height:100%"><img src="me-che-mua-cho-con/img/crowcurious.jpg" alt="Trang mẫu Reels động vật cảm động"><figcaption><b>93 triệu</b>lượt xem 1 Reel · Động vật cảm động</figcaption></figure></a>
-      <a href="truyen-sua-nha/"><figure style="margin:0;height:100%"><img src="truyen-sua-nha/img/riseandbuild-popular.jpg" alt="Kênh mẫu Shorts truyện sửa nhà"><figcaption><b>273 triệu</b>lượt xem toàn kênh · Truyện sửa nhà</figcaption></figure></a>
-      <a href="phim-ai/"><figure style="margin:0;height:100%"><img src="phim-ai/img/mythra.jpg" alt="Kênh mẫu phim AI"><figcaption><b>93 triệu</b>lượt xem 1 phim · Phim AI</figcaption></figure></a>
+    <div class="proof" aria-label="Số liệu kênh mẫu theo nhóm ngách">
+      <div class="pt big"><b>101 triệu</b><span>lượt xem 1 Short</span><em>Nhóm máy móc, xe &amp; công trình</em></div>
+      <div class="pt"><b>93 triệu</b><span>lượt xem 1 Reel</span><em>Nhóm Facebook Reels</em></div>
+      <div class="pt"><b>93 triệu</b><span>lượt xem 1 phim AI</span><em>Nhóm phim &amp; hoạt hình</em></div>
+      <div class="pt"><b>273 triệu</b><span>lượt xem toàn kênh, chỉ 65 Shorts</span><em>Kênh mẫu chưa tròn 1 năm</em></div>
+      <p class="pnote">Số liệu kênh mẫu công khai, cập nhật 12/2026. Tên kênh và ngách cụ thể gửi khi tư vấn.</p>
     </div>
   </div>
 </section>
@@ -313,21 +340,42 @@ footer b{color:var(--dark-ink)}
   </div>
 </section>
 
-<!-- 4. THƯ VIỆN NGÁCH -->
+<!-- 4. CHỌN HƯỚNG -->
 <section id="ngach">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow">Thư viện ngách</div>
-      <h2>27 ngách, mỗi ngách một kênh mẫu thật</h2>
-      <p class="lead">Bấm vào từng ngách để xem kênh mẫu, lý do chọn, rủi ro cần tránh và lộ trình làm việc chi tiết.</p>
+      <div class="eyebrow">Chọn hướng phù hợp</div>
+      <h2>27 ngách, gom thành 5 nhóm. Bạn chỉ cần chọn 1</h2>
+      <p class="lead">Không cần tự lướt hàng chục ngách. Trả lời 3 câu, bạn biết ngay mình hợp nhóm nào. Chuyên viên gửi qua Zalo 2–3 ngách cụ thể trong nhóm đó, kèm kênh mẫu và phân tích chi tiết.</p>
     </div>
-    <div class="filters" role="group" aria-label="Lọc ngách">
-      <button type="button" data-f="all" aria-pressed="true">Tất cả <span>27</span></button>
-      <button type="button" data-f="short" aria-pressed="false">Shorts &amp; Reels <span>20</span></button>
-      <button type="button" data-f="long" aria-pressed="false">Video dài <span>7</span></button>
+
+    <div class="quiz" id="quiz">
+      <div class="qstep" data-q="0">
+        <small>Câu 1/3</small><b>Bạn muốn làm trên nền tảng nào?</b>
+        <div class="opts"><button data-v="yt">YouTube</button><button data-v="fb">Facebook</button><button data-v="both">Cả hai</button></div>
+      </div>
+      <div class="qstep" data-q="1" hidden>
+        <small>Câu 2/3</small><b>Bạn muốn đi theo hướng nào?</b>
+        <div class="opts"><button data-v="short">Video ngắn: có video nhanh, đăng dày</button><button data-v="long">Video dài: kênh bền, nhiều quảng cáo hơn</button></div>
+      </div>
+      <div class="qstep" data-q="2" hidden>
+        <small>Câu 3/3</small><b>Bạn thích thể loại nào nhất?</b>
+        <div class="opts"><button data-v="may">Xe, máy móc, xây dựng</button><button data-v="tn">Thiên nhiên, động vật, ẩm thực</button><button data-v="truyen">Truyện, phim, hoạt hình</button><button data-v="game">Game</button></div>
+      </div>
+      <div class="qres" hidden>
+        <small>Bạn hợp với</small>
+        <b id="qname"></b>
+        <p id="qdesc"></p>
+        <div class="row">
+          <a class="btn btn-main" href="https://zalo.me/0823968319" target="_blank" rel="noopener">Nhắn Zalo nhận 2–3 ngách</a>
+          <button class="btn btn-ghost" type="button" id="qreset">Làm lại</button>
+        </div>
+        <p class="hint">Khi nhắn, ghi: <span id="qmsg"></span></p>
+      </div>
     </div>
-    <div class="grid" id="grid"></div>
-    <p class="note">Số liệu lấy từ kênh, trang mẫu công khai của người khác, cập nhật 12/2026, chỉ để tham khảo mức độ quan tâm của khán giả với ngách. Không phải kết quả của KENMMO hay của khách hàng.</p>
+
+    <div class="groups" id="groups"></div>
+    <p class="note">Số liệu lấy từ kênh, trang mẫu công khai của người khác, cập nhật 12/2026, chỉ để tham khảo mức độ quan tâm của khán giả với nhóm ngách. Không phải kết quả của KENMMO hay của khách hàng.</p>
     <div class="res">
       <div><b>Tài liệu miễn phí: Cách để Reels lên xu hướng</b><p>Hướng dẫn nhanh giúp Reels thu hút nhiều lượt xem hơn.</p></div>
       <a class="btn btn-ghost" href="reels-len-xu-huong/">Đọc ngay</a>
@@ -460,7 +508,7 @@ Không dùng nhận xét dựng sẵn.
       <p class="lead">Trước khi đưa một ngách vào thư viện, chúng tôi phân tích kênh mẫu thật: số liệu, cách kể chuyện, nhịp đăng và cả những rủi ro chính sách mà kênh đó đang mắc. Mỗi trang ngách là kết quả của quá trình đó.</p>
       <!-- Chỗ thêm vài dòng kinh nghiệm và các kênh đang vận hành của Mr Nghĩa / KENMMO -->
       <div class="facts">
-        <div class="fact"><b>27</b><span>trang phân tích ngách chi tiết</span></div>
+        <div class="fact"><b>27</b><span>ngách đã phân tích chi tiết</span></div>
         <div class="fact"><b>2</b><span>nền tảng: YouTube và Facebook</span></div>
         <div class="fact"><b>4</b><span>phiên làm việc 1–1 mỗi gói</span></div>
         <div class="fact"><b>0</b><span>lần phải lộ mặt, câu tiếng Anh phải nói</span></div>
@@ -477,7 +525,7 @@ Không dùng nhận xét dựng sẵn.
       <h2>Câu hỏi thường gặp</h2>
     </div>
     <div class="faq">
-      <details><summary>Máy cấu hình bao nhiêu thì làm được?</summary><p>Phần lớn ngách Shorts, Reels và phim AI dùng công cụ chạy trên trình duyệt, máy tính văn phòng có kết nối mạng ổn định là làm được. Riêng ngách game như GTA 5, Garry's Mod cần máy chơi được game đó. Khi tư vấn, chuyên viên sẽ hỏi cấu hình máy của bạn trước khi gợi ý ngách.</p></details>
+      <details><summary>Máy cấu hình bao nhiêu thì làm được?</summary><p>Phần lớn ngách Shorts, Reels và phim AI dùng công cụ chạy trên trình duyệt, máy tính văn phòng có kết nối mạng ổn định là làm được. Riêng ngách game cần máy chơi được game đó. Khi tư vấn, chuyên viên sẽ hỏi cấu hình máy của bạn trước khi gợi ý ngách.</p></details>
       <details><summary>Chi phí công cụ AI mỗi tháng là bao nhiêu?</summary><p>Tùy ngách và số video bạn định làm mỗi tuần. Có ngách bắt đầu được với gói miễn phí hoặc gói thấp, có ngách cần gói trả phí để làm video chất lượng. Chuyên viên sẽ báo cụ thể công cụ cần dùng cho ngách bạn chọn trước khi chốt lịch.</p></details>
       <details><summary>Bao lâu thì bật được kiếm tiền?</summary><p>Không ai hứa trước được. Với YouTube, kênh cần đạt ngưỡng của Chương trình Đối tác (theo lượt xem Shorts hoặc giờ xem video dài) và được YouTube xét duyệt nội dung. Tốc độ đạt ngưỡng phụ thuộc vào ngách, chất lượng video và việc bạn đăng đều đặn.</p></details>
       <details><summary>Nhận tiền về Việt Nam như thế nào?</summary><p>Doanh thu YouTube được thanh toán qua Google AdSense, chuyển về tài khoản ngân hàng tại Việt Nam. Trong buổi làm việc, chuyên viên hướng dẫn cách khai thông tin thanh toán và thuế cho đúng.</p></details>
@@ -513,7 +561,7 @@ Không dùng nhận xét dựng sẵn.
   <div class="wrap">
     <p><b>KENMMO</b> · Đồng hành 1–1 xây kênh YouTube, Facebook view ngoại · Quản lý: Mr Nghĩa 0823.968.319</p>
     <p>Lưu ý: Kết quả phát triển kênh (lượt xem, thu nhập, việc được duyệt kiếm tiền) phụ thuộc vào chính sách của YouTube và Meta, chất lượng nội dung và mức độ thực hiện của khách hàng. Chúng tôi đồng hành và tư vấn về quy trình, không cam kết con số cụ thể về lượt xem hay doanh thu. Số liệu kênh mẫu trên trang thuộc về chủ sở hữu tương ứng và chỉ để tham khảo.</p>
-    <p>Facebook là nhãn hiệu của Meta, YouTube là nhãn hiệu của Google. Tên kênh, tên game được nhắc đến thuộc chủ sở hữu tương ứng. Dịch vụ này không liên kết với các đơn vị trên.</p>
+    <p>Facebook là nhãn hiệu của Meta, YouTube là nhãn hiệu của Google. Tên kênh, tên game được nhắc đến (nếu có) thuộc chủ sở hữu tương ứng. Dịch vụ này không liên kết với các đơn vị trên.</p>
   </div>
 </footer>
 
@@ -523,48 +571,33 @@ Không dùng nhận xét dựng sẵn.
 </div>
 
 <script>
-var N=[
- ["may-gat-do-choi","Máy gặt đồ chơi","short","mowtor-popular.jpg","101 triệu","lượt xem 1 Short · YouTube Shorts"],
- ["me-che-mua-cho-con","Động vật cảm động","reel","crowcurious.jpg","93 triệu","lượt xem 1 Reel · Facebook Reels"],
- ["chim-an-trai-cay","Chim ăn trái cây","reel","birds.jpg","92,8 triệu","lượt xem 1 Reel · Facebook Reels"],
- ["dai-chien-robot","Đại chiến robot","short","botwarsusa-popular.jpg","74 triệu","lượt xem 1 Short · kênh chưa đến 3 tháng"],
- ["truyen-sua-nha","Truyện sửa nhà","short","riseandbuild-popular.jpg","71 triệu","lượt xem 1 Short · 273 triệu toàn kênh"],
- ["bac-dua-thu-vuot-dia-hinh","Bác đưa thư vượt địa hình","short","deliveriesgonewild-popular.jpg","60 triệu","lượt xem 1 Short · YouTube Shorts"],
- ["tuong-cay-topiary","Bà ngoại trồng tượng cây","short","grannybuilder-popular.jpg","54 triệu","lượt xem 1 Short · 215 triệu toàn kênh"],
- ["mon-an-hoat-hinh-doi-song-binh-yen","Hoạt hình ẩm thực ấm áp","reel","mellowa.jpg","38 triệu","lượt xem 1 Reel · Facebook Reels"],
- ["hoa-no-vuon-hoa-trong-mo","Hoa nở, vườn hoa trong mơ","short","buildora-popular.jpg","23 triệu","lượt xem 1 Short · YouTube Shorts"],
- ["the-gioi-ti-hon-mon-an-khong-lo","Ẩm thực tí hon","short","bloomsy.jpg","13 triệu","lượt xem 1 Short · kênh mẫu chỉ 25 video"],
- ["sieu-xe-off-road","Siêu xe hóa quái vật off-road","short","khamix-popular.jpg","10 triệu","lượt xem 1 Short · 47,8 triệu toàn kênh"],
- ["ben-trong-nha-may-thuc-pham","Bên trong nhà máy thực phẩm","short","factorycrave-popular.jpg","9,9 triệu","lượt xem 1 Short · kênh mẫu 39 video"],
- ["do-uong-trai-cay","Công thức đồ uống trái cây","reel","receitas.jpg","9,3 triệu","lượt xem 1 Reel · Facebook Reels"],
- ["truyen-ai-trai-cay-khong-lo","Truyện AI trái cây khổng lồ","reel","ramesh.jpg","8,9 triệu","lượt xem 1 Reel · Facebook Reels"],
- ["vuon-rau-sau-nha","Làm vườn sau nhà","short","soothingfarm.jpg","6 triệu","lượt xem 1 Short · YouTube Shorts"],
- ["hoi-sinh-dong-co","Hồi sinh động cơ siêu xe","short","torquerevival-popular.jpg","5,7 triệu","lượt xem 1 Short · kênh mới 5 tuần"],
- ["ca-mu-bach-tuoc-san-ho","Thế giới đại dương","short","underwater7-popular.jpg","5,7 triệu","lượt xem 1 Short · kênh 6,15K đăng ký"],
- ["vong-doi-cay","Vòng đời cây","short","toonivox-popular.jpg","5,5 triệu","lượt xem 1 Short · kênh 3,32K đăng ký"],
- ["vuon-rau-cay-an-trai","Vườn rau, cây ăn trái","reel","garden.jpg","4,3 triệu","lượt xem 1 Reel · Facebook Reels"],
- ["diy-san-vuon","DIY sân vườn","short","ferafixes.jpg","468K","lượt xem 1 Short · công thức trước / sau"],
- ["phim-ai","Phim AI","long","mythra.jpg","93 triệu","lượt xem 1 phim AI · phim dài + Shorts trích đoạn"],
- ["phim-gia-tuong-ai","Phim giả tưởng AI dài tập","long","wufotv-popular.jpg","34,7 triệu","lượt xem toàn kênh · kênh chưa đến 6 tháng"],
- ["gta","GTA 5","long","g1.jpg","230 triệu+","bản GTA 5 đã bán · khán giả mọi quốc gia"],
- ["garrys-mod","Garry's Mod","long","m1.jpg","25 triệu+","bản game đã bán · máy cấu hình vừa phải"],
- ["san-xuat","Sản xuất, chế tạo","long","woodenmaster.jpg","3,5 triệu","người đăng ký kênh chế tạo xe gỗ"],
- ["dong-vat","Phim tài liệu động vật","long","wildbird.jpg","~2x","giá quảng cáo so với gaming"],
- ["hoat-hinh","Hoạt hình","long","kdhmystery.jpg","4 hướng","ngách hoạt hình đang lên · không cần biết vẽ"]
-];
-var L={short:"Shorts",reel:"Reels",long:"Video dài"};
-var g=document.getElementById("grid");
-g.innerHTML=N.map(function(n){
- var t=n[2]==="long"?"long":"short";
- return '<a class="card" data-t="'+t+'" href="'+n[0]+'/"><div class="thumb"><img loading="lazy" src="'+n[0]+'/img/'+n[3]+'" alt="Kênh mẫu ngách '+n[1]+'"><span class="tag'+(t==="long"?" long":"")+'">'+L[n[2]]+'</span></div><div class="body"><h3>'+n[1]+'</h3><div class="num">'+n[4]+'<small>'+n[5]+'</small></div></div><span class="more">Xem chi tiết →</span></a>';
+var G={
+ may:{n:"Máy móc, xe & công trình",k:"Shorts & Reels",c:8,top:"101 triệu",u:"lượt xem 1 Short",d:"Máy đồ chơi, xe độ, robot, sửa nhà, nhà máy. Mỗi video là một màn biến đổi trước – sau, người xem phải xem đến cuối.",g:"Gói Shorts & Reels · 1 ngày"},
+ tn:{n:"Thiên nhiên, cây cối & ẩm thực",k:"Shorts & Reels",c:6,top:"54 triệu",u:"lượt xem 1 Short",d:"Cây cối, hoa, vườn, đại dương, ẩm thực tí hon. Video thư giãn, không lời thoại, khán giả toàn cầu.",g:"Gói Shorts & Reels · 1 ngày"},
+ fb:{n:"Facebook Reels cảm xúc",k:"Facebook Reels",c:6,top:"93 triệu",u:"lượt xem 1 Reel",d:"Động vật, chim, hoạt hình ẩm thực, truyện AI nhiều tập. Xây trang Facebook trước, đăng kèm YouTube Shorts.",g:"Gói Shorts & Reels · 1 ngày"},
+ phim:{n:"Phim AI & hoạt hình",k:"Video dài",c:3,top:"93 triệu",u:"lượt xem 1 phim AI",d:"Phim giả tưởng nhiều phần, hoạt hình theo trend. Một người làm được cả bộ phim, không cần biết vẽ.",g:"Gói Video dài · 2 ngày"},
+ dai:{n:"Game, động vật & chế tạo",k:"Video dài",c:4,top:"~2x",u:"giá quảng cáo nhóm thiên nhiên so với gaming",d:"Kênh game quốc tế, phim tài liệu động vật, video chế tạo. Video dài, người xem quay lại, kênh bền.",g:"Gói Video dài · 2 ngày"}
+};
+var order=["may","tn","fb","phim","dai"];
+document.getElementById("groups").innerHTML=order.map(function(id){var x=G[id];
+ return '<article class="grp" id="g-'+id+'"><span class="tag'+(x.k==="Video dài"?" long":"")+'">'+x.k+'</span><h3>'+x.n+'</h3><div class="num">'+x.top+'<small>'+x.u+'</small></div><p>'+x.d+'</p><div class="gm"><span>'+x.c+' ngách</span><span>'+x.g+'</span></div><a class="more" href="https://zalo.me/0823968319" target="_blank" rel="noopener">Nhận ngách nhóm này qua Zalo →</a></article>';
 }).join("");
-document.querySelectorAll(".filters button").forEach(function(b){
- b.addEventListener("click",function(){
-  var f=b.dataset.f;
-  document.querySelectorAll(".filters button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
-  g.querySelectorAll(".card").forEach(function(c){c.hidden=!(f==="all"||c.dataset.t===f)});
- });
-});
+var ans=[],steps=document.querySelectorAll(".qstep"),res=document.querySelector(".qres");
+function pick(){
+ var plat=ans[0],len=ans[1],th=ans[2];
+ if(len==="long") return (th==="truyen")?"phim":"dai";
+ if(plat==="fb") return (th==="may"||th==="game")?"may":"fb";
+ if(th==="may"||th==="game") return "may";
+ if(th==="truyen") return "fb";
+ return "tn";
+}
+steps.forEach(function(st,i){st.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){
+ ans[i]=b.dataset.v; st.hidden=true;
+ if(i<steps.length-1){steps[i+1].hidden=false;}
+ else{var id=pick(),x=G[id];document.getElementById("qname").textContent=x.n;document.getElementById("qdesc").textContent=x.d+" "+x.g+".";document.getElementById("qmsg").textContent='"Tôi hợp nhóm '+x.n+', gửi tôi 2–3 ngách"';res.hidden=false;
+  document.querySelectorAll(".grp").forEach(function(g){g.classList.toggle("on",g.id==="g-"+id)});}
+})})});
+document.getElementById("qreset").addEventListener("click",function(){ans=[];res.hidden=true;steps.forEach(function(s,i){s.hidden=i>0});document.querySelectorAll(".grp").forEach(function(g){g.classList.remove("on")});});
 document.getElementById("copy-phone").addEventListener("click",function(){
  var s=document.getElementById("copy-status");
  try{navigator.clipboard.writeText("0823968319").then(function(){s.textContent="Đã sao chép số 0823.968.319"},function(){s.textContent="Bấm giữ số điện thoại để sao chép."})}catch(e){s.textContent="Bấm giữ số điện thoại để sao chép."}
